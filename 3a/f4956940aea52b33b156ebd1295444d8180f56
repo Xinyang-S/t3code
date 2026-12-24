@@ -1,0 +1,19 @@
+apps/web/src/components/CommandPalette.composition.browser.test.tsx
+  s_124c77c3b662c5::t_ae1c3dcfe0b847 233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "3af4956940aea52b33b156ebd1295444d8180f56",
+  "prompts": {},
+  "sessions": {
+    "s_124c77c3b662c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a621-0c1f-7422-bd35-1936dd6ae3bb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xinyang Sun <xinyang.sun@foxmail.com>"
+    }
+  }
+}
