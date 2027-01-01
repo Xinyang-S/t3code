@@ -1,0 +1,19 @@
+apps/web/src/components/ThreadNotificationCoordinator.badge.browser.test.ts
+  s_4ede091d38b707::t_991855aee86a57 2,161-165,193,622-651
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "8a1eaacb0cba5a06d35e6655e52bc8d1b798ebee",
+  "prompts": {},
+  "sessions": {
+    "s_4ede091d38b707": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a32-f324-7ef2-91c7-8d561445faad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xinyang Sun <xinyang.sun@foxmail.com>"
+    }
+  }
+}

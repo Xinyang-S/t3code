@@ -1,0 +1,29 @@
+apps/web/src/components/CommandPalette.browser.test.tsx
+  s_bc1a97291ec40a::t_afa22d54ef11ed 12
+apps/web/src/components/CommandPalette.composition.browser.test.tsx
+  s_bc1a97291ec40a::t_02acf7d1dd4a29 9
+apps/web/src/components/CommandPalette.tsx
+  s_bc1a97291ec40a::t_6ad1105bcfd737 4,97,117,183,285,344-355,359,407-408
+apps/web/src/components/files/ProjectFilePicker.tsx
+  s_bc1a97291ec40a::t_5102e28996c57f 24,89,179-185
+apps/web/src/components/search/ProjectContentSearchDialog.tsx
+  s_bc1a97291ec40a::t_c93ad7e1f0e866 22,107,116,357
+apps/web/src/routes/__root.tsx
+  s_bc1a97291ec40a::t_04ecbdb6ef3af3 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "f408c2ac12a72202edfe3a95738e318e7dfd931f",
+  "prompts": {},
+  "sessions": {
+    "s_bc1a97291ec40a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277a5-0a87-7230-978b-898d52917594",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xinyang Sun <xinyang.sun@foxmail.com>"
+    }
+  }
+}

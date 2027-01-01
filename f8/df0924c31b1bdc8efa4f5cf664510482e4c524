@@ -1,0 +1,59 @@
+apps/server/src/auth/RpcAuthorization.ts
+  s_bc1a97291ec40a::t_bbb1ef7a53be61 268
+apps/server/src/environment/ServerEnvironment.ts
+  s_bc1a97291ec40a::t_b7c02f0746f320 280
+apps/server/src/notifications/AgentAlerts.test.ts
+  s_bc1a97291ec40a::t_04745d1968a75c 1-50
+apps/server/src/notifications/AgentAlerts.ts
+  s_bc1a97291ec40a::t_fd87eb022bb684 1-48
+apps/server/src/observability/RpcInstrumentation.ts
+  s_bc1a97291ec40a::t_ffa19c90f75d92 289
+apps/server/src/orchestration-v2/Adapters/ClaudeAdapter.ts
+  s_bc1a97291ec40a::t_3d4a2a91efcdc5 1-5,2911,3089-3092,3113-3122,6865,15508-15515,15805
+apps/server/src/orchestration-v2/Adapters/claudePushNotification.test.ts
+  s_bc1a97291ec40a::t_c88258a82ac393 1-114
+apps/server/src/orchestration-v2/Adapters/claudePushNotification.ts
+  s_bc1a97291ec40a::t_c1ac7b1dbef4c5 1-78
+apps/server/src/server.ts
+  s_bc1a97291ec40a::t_3add6422849cb9 148,888-889
+apps/server/src/ws.ts
+  s_bc1a97291ec40a::t_1586d97cce3372 242,1239,2814,2851
+apps/web/src/components/ThreadNotificationCoordinator.badge.browser.test.ts
+  s_4ede091d38b707::t_20c496bdb472d8 5,44-55,119-123,280-282,538-614
+packages/client-runtime/src/rpc/client.ts
+  s_bc1a97291ec40a::t_a7a8294ad48395 85
+packages/client-runtime/src/state/server.ts
+  s_bc1a97291ec40a::t_39b0d564960105 2292-2300
+packages/contracts/src/agentAlert.ts
+  s_bc1a97291ec40a::t_8156f3fb983d21 1-12
+packages/contracts/src/environment.ts
+  s_bc1a97291ec40a::t_5bbeba5bba390f 200-201
+packages/contracts/src/index.ts
+  s_bc1a97291ec40a::t_6f9d98e494dc75 1
+packages/contracts/src/rpc.ts
+  s_bc1a97291ec40a::t_35db40ae183ab4 1,795,2705-2711,2970
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "f8df0924c31b1bdc8efa4f5cf664510482e4c524",
+  "prompts": {},
+  "sessions": {
+    "s_4ede091d38b707": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27a32-f324-7ef2-91c7-8d561445faad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xinyang Sun <xinyang.sun@foxmail.com>"
+    },
+    "s_bc1a97291ec40a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277a5-0a87-7230-978b-898d52917594",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Xinyang Sun <xinyang.sun@foxmail.com>"
+    }
+  }
+}
